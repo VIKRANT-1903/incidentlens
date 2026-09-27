@@ -8,14 +8,14 @@ This is the build sequence for the backend. The user has explicitly chosen desig
 - [x] Record architecture and datastore decisions in `docs/architecture.md`.
 - [x] Record REST, authentication, WebSocket, and simulator contracts in `docs/api-design.md`.
 - [x] Create this phased implementation checklist.
-- [ ] Choose the exact Spring Boot 3.x, Java 21, Maven, and library versions.
-- [ ] Add Maven Wrapper, `.gitignore`, README skeleton, and application profiles.
+- [x] Choose the exact Spring Boot 3.x, Java 21, Gradle, and library versions.
+- [x] Add Gradle files, `.gitignore`, and application profiles.
 
 ## Phase 1 — Foundation and tenant configuration
 
-- [ ] Create the Spring Boot application and package-by-feature modules.
+- [x] Create the Spring Boot application and package-by-feature modules.
 - [ ] Add configuration binding for PostgreSQL, JWT, API-key pepper, and environment-driven settings.
-- [ ] Add Flyway migrations for users, projects, environments, registered services, project API keys, and indexes/constraints.
+- [x] Add Flyway migrations for users, projects, environments, registered services, project API keys, and indexes/constraints.
 - [ ] Implement registration with BCrypt and login with signed JWTs.
 - [ ] Implement project, environment, service, and API-key APIs with ownership checks.
 - [ ] Verify migrations and startup against PostgreSQL in Docker Compose.
